@@ -1,0 +1,34 @@
+{
+  "cpp-13-x86-64-linux-gnu_13.4.0-10ubuntu1_amd64.deb": {
+    "url": "https://archive.ubuntu.com/ubuntu/pool/universe/g/gcc-13/cpp-13-x86-64-linux-gnu_13.4.0-10ubuntu1_amd64.deb",
+    "sha256": "ea9fa7cfc940b0bea4eaeb2c065af26eed696975e4c11b0dfbd137dd38dffc5b"
+  },
+  "g++-13-x86-64-linux-gnu_13.4.0-10ubuntu1_amd64.deb": {
+    "url": "https://archive.ubuntu.com/ubuntu/pool/universe/g/gcc-13/g++-13-x86-64-linux-gnu_13.4.0-10ubuntu1_amd64.deb",
+    "sha256": "b7ca089fc8a4776aabe956c5793c6eec34c04ae9d963bdd8a3f4d0d108c723c6"
+  },
+  "gcc-13-x86-64-linux-gnu_13.4.0-10ubuntu1_amd64.deb": {
+    "url": "https://archive.ubuntu.com/ubuntu/pool/universe/g/gcc-13/gcc-13-x86-64-linux-gnu_13.4.0-10ubuntu1_amd64.deb",
+    "sha256": "50c13f3566f5d5960e2d14a507aa42b5c7b98c92d9defb5eeddd26d0d6fa52ac"
+  },
+  "libgcc-13-dev_13.4.0-10ubuntu1_amd64.deb": {
+    "url": "https://archive.ubuntu.com/ubuntu/pool/universe/g/gcc-13/libgcc-13-dev_13.4.0-10ubuntu1_amd64.deb",
+    "sha256": "a6ab0765cd11b16e3c020e40d1522fd804f7109701a75cf0fb5727411b49b49b"
+  },
+  "libstdc++-13-dev_13.4.0-10ubuntu1_amd64.deb": {
+    "url": "https://archive.ubuntu.com/ubuntu/pool/universe/g/gcc-13/libstdc++-13-dev_13.4.0-10ubuntu1_amd64.deb",
+    "sha256": "d04daea35919df44ce85dba44ce384a8590bd44a95c2b9310c4c3449a9943c3a"
+  },
+  "cuda_nvcc.tar.xz": {
+    "url": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvcc/linux-x86_64/cuda_nvcc-linux-x86_64-12.6.85-archive.tar.xz",
+    "sha256": "840deff234d9bef20d6856439c49881cb4f29423b214f9ecd2fa59b7ac323817"
+  },
+  "cuda_cudart.tar.xz": {
+    "url": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/linux-x86_64/cuda_cudart-linux-x86_64-12.6.77-archive.tar.xz",
+    "sha256": "f74689258a60fd9c5bdfa7679458527a55e22442691ba678dcfaeffbf4391ef9"
+  },
+  "cuda_cccl.tar.xz": {
+    "url": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cccl/linux-x86_64/cuda_cccl-linux-x86_64-12.6.77-archive.tar.xz",
+    "sha256": "9c3145ef01f73e50c0f5fcf923f0899c847f487c529817daa8f8b1a3ecf20925"
+  }
+}
